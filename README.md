@@ -7,5 +7,5 @@ I'm a Senior Computer Science student at NC State University graduating in May 2
 - ⚡ Fun fact: My first interest in game development was modding the game Terraria in high school.
 
 📫 How to reach me:<br>
-  -[LinkedIn](www.linkedin.com/in/dominic-latiolais-8b95112b3)<br>
-  -[Email](mailto:b1uedonut8@gmail.com)
+  - [LinkedIn](www.linkedin.com/in/dominic-latiolais-8b95112b3)<br>
+  - [Email](mailto:b1uedonut8@gmail.com)
